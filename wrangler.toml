@@ -1,0 +1,7 @@
+name = "ikariam-rc-bot"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Secret à définir après le déploiement :
+#   npx wrangler secret put DISCORD_PUBLIC_KEY
+# Ne jamais commiter la clé, le token bot, ni un fichier .dev.vars.

@@ -1,0 +1,12 @@
+{
+  "name": "ikariam-rc-bot",
+  "private": true,
+  "type": "module",
+  "description": "Bot Discord qui résume les rapports de combat Ikariam (FR)",
+  "scripts": {
+    "test": "node --test test/test.js",
+    "resume": "node src/cli.js",
+    "register": "node src/register-commands.js",
+    "deploy": "wrangler deploy"
+  }
+}
